@@ -1,0 +1,12 @@
+*
+!/CODE_OF_CONDUCT.md
+!/CONTRIBUTING.md
+!/FUNDING.yml
+!/GOVERNANCE.md
+!/SECURITY.md
+!/SUPPORT.md
+!/.gitattributes
+!/.gitignore
+
+Thumbs.db
+.DS_Store
