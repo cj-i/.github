@@ -1,10 +1,15 @@
 *
+!/.github/
+!/.github/**
+!/ACCESSIBILITY.md
 !/CODE_OF_CONDUCT.md
 !/CONTRIBUTING.md
 !/FUNDING.yml
-!/GOVERNANCE.md
+!/PULL_REQUEST_TEMPLATE.md
 !/SECURITY.md
 !/SUPPORT.md
+!/VULNERABILITY_REPORT.yml
+!/dependabot.yml
 !/.gitattributes
 !/.gitignore
 
